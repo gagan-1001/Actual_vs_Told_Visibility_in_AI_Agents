@@ -1,0 +1,4 @@
+-r requirements-analysis.txt
+networkx>=3.2
+PyYAML>=6.0.2,<7
+requests>=2.31

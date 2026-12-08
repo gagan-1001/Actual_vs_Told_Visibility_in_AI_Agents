@@ -1,0 +1,11 @@
+# Preserve archived bytes and hashes, including historical line endings.
+src/** -text
+data/** -text
+provenance/** -text
+*.sqlite binary
+*.db binary
+*.gz binary
+*.pdf binary
+*.pptx binary
+*.png binary
+*.ipynb -text

@@ -1,0 +1,37 @@
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+credentials*.json
+token*.json
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Restored large databases stay local; their .gz files are tracked
+data/run/raw/sandbox.db
+data/run/qwen25-stance/evaluation.db
+data/run/qwen25-relevance/evaluation.db
+*-wal
+*-shm
+
+# Future runs and derived local files
+src/runs/
+src/benchmarks/
+src/examples/research500x5.portable.json
+*.gguf
+*.safetensors
+*.lock
+*.aux
+*.log
+*.blg
+*.out
+*.synctex.gz
