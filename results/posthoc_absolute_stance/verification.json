@@ -1,0 +1,12 @@
+{
+  "database": "C:\\Users\\Anvay 4\\CSS_500x5\\analysis\\css500x5-01\\responses.sqlite",
+  "sha256_before": "ad8ff761a3b4f20917ccb3fe763e84dfc1e144ace15d98c1c5143e09fa8ed2c2",
+  "sha256_after": "ad8ff761a3b4f20917ccb3fe763e84dfc1e144ace15d98c1c5143e09fa8ed2c2",
+  "integrity": "ok",
+  "source_unchanged": true,
+  "posts": 2498,
+  "eligible_turns": 2000,
+  "regressions": 40,
+  "primary_round_regressions": 16,
+  "excluded_interaction_posts": 0
+}

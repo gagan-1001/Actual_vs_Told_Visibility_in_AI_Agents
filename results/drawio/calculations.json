@@ -1,0 +1,78 @@
+{
+  "run": "css500x5-01",
+  "pages": [
+    "Overview",
+    "Notation - indices",
+    "Cells and pairing",
+    "Degree mathematics",
+    "Network construction",
+    "Feeds and rounds",
+    "Stance scoring",
+    "Agent zero calculation",
+    "OLS calculation",
+    "Expanded factorial model",
+    "Binary substitutions",
+    "Hypothesis contrasts",
+    "Uncertainty and fit",
+    "Round-specific estimates",
+    "Sources and provenance"
+  ],
+  "agents": 500,
+  "edges": 6244,
+  "degree_histogram": {
+    "4": 84,
+    "6": 84,
+    "8": 82,
+    "16": 62,
+    "18": 64,
+    "20": 62,
+    "22": 62
+  },
+  "agent0_round1": {
+    "X": -0.4,
+    "Y": 0,
+    "feed_scores": [
+      -2,
+      -2,
+      0,
+      2,
+      0
+    ],
+    "source_agents": [
+      364,
+      452,
+      169,
+      228,
+      179
+    ]
+  },
+  "LL_round1": {
+    "n": 125,
+    "x_mean": -0.714,
+    "y_mean": -0.616,
+    "Sxx": 49.57577777777778,
+    "Sxy": 11.821999999999997,
+    "alpha": -0.44573725520079255,
+    "beta": 0.23846322801009448,
+    "SSE": 232.74888771846466,
+    "SST": 235.568
+  },
+  "factorial_round1": {
+    "Intercept": -0.44573725520079255,
+    "previous_incoming_stance": 0.23846322801009495,
+    "A": 0.1076996068145174,
+    "previous_incoming_stance:A": 0.27908184033988603,
+    "T": -0.09689400289568001,
+    "previous_incoming_stance:T": -0.1581148499939498,
+    "A:T": -0.07954819730294821,
+    "previous_incoming_stance:A:T": -0.19940962756676944
+  },
+  "source_sha256": {
+    "C:\\Users\\Anvay 4\\CSS_500x5\\examples\\locked_design.json": "e9fe1ddbda6954ea9bf917282c410961b6455cec0f3c67e0b2844010d5cfdba0",
+    "C:\\Users\\Anvay 4\\CSS_500x5\\analysis\\css500x5-01\\responses.sqlite": "ad8ff761a3b4f20917ccb3fe763e84dfc1e144ace15d98c1c5143e09fa8ed2c2",
+    "C:\\Users\\Anvay 4\\CSS_500x5\\analysis\\css500x5-01\\round_statistics.csv": "9e130aab624c9105e636c74cef9034703d591be85d0613700964f3c82536667c",
+    "C:\\Users\\Anvay 4\\CSS_500x5\\analysis\\css500x5-01\\slope_contrasts_by_round.csv": "ce233c488d230eeb2811528debafc234088c25e707ceb868836e1189c6f770e8",
+    "C:\\Users\\Anvay 4\\CSS_500x5\\sandbox\\paired_design.py": "2c7ca6eac1c8d72e16a626e85135fbf216928ebd4ee3377117cfec4f4e55c97d",
+    "C:\\Users\\Anvay 4\\CSS_500x5\\evaluation\\rubrics.py": "147e73405863783a91c38d3aebda86b1553accdf927b5d316307388f01b9c702"
+  }
+}
