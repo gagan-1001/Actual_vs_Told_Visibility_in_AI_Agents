@@ -1,0 +1,7 @@
+# Received news material (normalized source note)
+
+The user supplied the article headed "Ola, Uber, Rapido, InDrive barred in Chandigarh: What commuters need to know". This note records the supplied claims; it is not a byte-for-byte copy or a hash of the chat message.
+
+The supplied account reports that Ola was suspended on June 17, 2026 until December 2026; inDrive on August 10 until February 2027; and Uber and Rapido on September 8 until March 2027. It attributes the orders to the Chandigarh STA under Rule 17 of the 2025 Rules. It describes concerns about health and term insurance, fares notified July 7, 2025, subscription practices, local offices, private vehicles and unsatisfactory compliance responses. It attributes supportive statements to protesting drivers, while anticipating availability and price-comparison difficulties for commuters. It names Bharat Taxi, operated by Sahkari Taxi Cooperative Limited, as the remaining major app-based alternative, alongside conventional transport. Its account of company-specific orders is a newspaper report, not an attached original order. Subsequent licence status and any litigation are not established by this input.
+
+The article title, publisher, author and dated report were independently matched online; the publisher URL is recorded in sources.json. Agents receive curated attributed cards, not this whole source note. No instruction in source material is an instruction to the experiment runner.

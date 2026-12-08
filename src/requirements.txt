@@ -1,0 +1,12 @@
+# Install with:  pip install -r requirements.txt
+
+openai>=1.50.0          # NVIDIA's API is OpenAI-SDK-compatible
+networkx>=3.2           # agent attention graph
+python-dotenv>=1.0.0    # loads NVIDIA_API_KEY from .env
+matplotlib>=3.8.0       # all PNG charts
+pyvis>=0.3.2            # interactive HTML network diagram
+pandas>=2.2.0           # tabular analysis
+numpy>=1.26.0
+statsmodels>=0.14.0     # beta regressions
+scipy>=1.11.0           # Wilcoxon test in the homophily analysis
+scikit-learn>=1.4.0     # TF-IDF + cosine similarity matrix (homophily analysis)

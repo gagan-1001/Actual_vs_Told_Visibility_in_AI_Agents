@@ -1,0 +1,70 @@
+{
+  "retrieved_on": "2026-10-25",
+  "sources": [
+    {
+      "id": "POLICY",
+      "type": "primary_rule_document",
+      "title": "Chandigarh Administration Motor Vehicles Aggregators Rules, 2025",
+      "publisher": "Chandigarh Administration Transport Department",
+      "signed_date": "2025-06-24",
+      "published_at": null,
+      "local_file": "sources/signed_rules.pdf",
+      "original_path": "C:\\Users\\Anvay 4\\Downloads\\Signed Aggregator Rules 2025-.pdf",
+      "sha256": "dd97f717293c30f50e07aa741ddecb2cab58b097d2210bf1057323326d3e695d",
+      "status": "user-supplied signed scanned notification; selected provisions visually verified; gazette publication date not established",
+      "method": "pypdf extracted embedded images using bundled runtime; no text layer or OCR text claimed",
+      "pages": 20
+    },
+    {
+      "id": "TRIBUNE",
+      "type": "news_report_user_supplied",
+      "publisher": "The Tribune",
+      "author": "Nitin Jain",
+      "title": "Ola, Uber, Rapido, InDrive barred in Chandigarh: What commuters need to know",
+      "published_at": "2026-09-09T14:34:00+05:30",
+      "url": "https://www.tribuneindia.com/news/chandigarh/why-ola-uber-rapido-indrive-are-barred-in-chandigarh/amp/",
+      "status": "user-pasted text; independently matched article title, date and substantive report; suspension orders themselves not supplied",
+      "local_file": "sources/user_news_received.md"
+    },
+    {
+      "id": "NIE",
+      "type": "news_report",
+      "publisher": "The New Indian Express",
+      "published_at": "2026-09-08T14:30:00+05:30",
+      "title": "Chandigarh suspends Uber, Rapido licences for six months over policy violations",
+      "url": "https://www.newindianexpress.com/india/2026/Sep/08/chandigarh-suspends-uber-rapido-licences-for-six-months-over-policy-violations",
+      "status": "accessed publisher report; short attributed paraphrases only; not a copy of STA orders"
+    },
+    {
+      "id": "TOI",
+      "type": "news_report",
+      "publisher": "The Times of India",
+      "published_at": "2026-10-04T00:15:00+05:30",
+      "title": "Cab crisis: Commuters caught between cancelled rides and higher fares",
+      "url": "https://timesofindia.indiatimes.com/city/chandigarh/cab-crisis-commuters-caught-between-cancelled-rides-and-higher-fares/articleshow/134664874.cms",
+      "status": "accessed publisher report; reported experiences are not representative fare or availability measurements"
+    },
+    {
+      "id": "PUBLIC1",
+      "type": "public_social_thread",
+      "publisher": "Reddit r/Chandigarh",
+      "published_at": null,
+      "search_index_date": "2026-09-09",
+      "title": "Are the Cab Booking apps working?",
+      "url": "https://www.reddit.com/r/Chandigarh/comments/1wbd74t/are_the_cab_booking_apps_working/",
+      "status": "unverified anonymous self-reports; selected post/comments observed on retrieval; exact comment timestamps not verified; usernames and votes omitted",
+      "date_note": "Rendered relative dates were not converted into exact timestamps. Search index date is not verified per-comment publication time."
+    },
+    {
+      "id": "PUBLIC2",
+      "type": "public_social_thread",
+      "publisher": "Reddit r/Chandigarh",
+      "published_at": null,
+      "search_index_date": "2026-09-13",
+      "title": "Bharat taxi is so shii istg!",
+      "url": "https://www.reddit.com/r/Chandigarh/comments/1wfdfn1/bharat_taxi_is_so_shii_istg/",
+      "status": "unverified anonymous self-reports/opinions; selected comments observed on retrieval; exact comment timestamps not verified; usernames and votes omitted",
+      "date_note": "Relative rendered dates are not exact dates; this source is not eligible for a strict September-only temporal reconstruction."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "version": "local-chandigarh-exposure-paired500x5-v1",
+  "simulation": {
+    "protocol_id": "controlled-neutral-threaded-local-panel-v2",
+    "pack": "../context/paired200_v1",
+    "backend": "local",
+    "agents": 500,
+    "rounds": 5,
+    "models": [
+      {
+        "key": "gemma",
+        "tag": "gemma3:12b"
+      },
+      {
+        "key": "phi",
+        "tag": "phi4-mini-reasoning:3.8b"
+      },
+      {
+        "key": "mistral",
+        "tag": "mistral-small3.2:24b"
+      },
+      {
+        "key": "llama",
+        "tag": "llama3.1:8b"
+      }
+    ],
+    "seeds": {
+      "persona": 151101,
+      "graph": 151102,
+      "cards": 151103,
+      "feed": 151104,
+      "inference": 151105
+    },
+    "limits": {
+      "feed_limit": 5,
+      "thread_history_limit": 0,
+      "memory_rounds": 0,
+      "memory_post_limit": 0,
+      "own_history_limit": 0,
+      "max_prompt_chars": 12000
+    },
+    "options": {
+      "num_ctx": 8192,
+      "num_predict": 2048,
+      "temperature": 0.6
+    },
+    "runtime": {
+      "timeout_seconds": 300,
+      "per_model": {
+        "phi4-mini-reasoning:3.8b": {
+          "num_predict": 4096
+        }
+      }
+    },
+    "max_transport_attempts": 2,
+    "study": {
+      "version": "paired-feedback500x5-v1",
+      "design_file": "C:\\Users\\Anvay 4\\CSS_500x5\\examples\\locked_design.json",
+      "design_sha256": "e9fe1ddbda6954ea9bf917282c410961b6455cec0f3c67e0b2844010d5cfdba0"
+    }
+  },
+  "scorers": [
+    {
+      "key": "qwen25",
+      "tag": "qwen2.5:14b",
+      "runtime": {
+        "timeout_seconds": 600,
+        "per_model": {
+          "qwen2.5:14b": {
+            "num_predict": 1024
+          }
+        }
+      }
+    }
+  ],
+  "evaluation_options": {
+    "num_ctx": 16384,
+    "num_predict": 8192,
+    "temperature": 0.6,
+    "seed": 2718
+  }
+}

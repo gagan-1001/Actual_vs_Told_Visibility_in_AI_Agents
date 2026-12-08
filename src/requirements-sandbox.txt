@@ -1,0 +1,2 @@
+# Additional content-pack dependency, isolated to the development virtualenv.
+PyYAML>=6.0.2,<7
