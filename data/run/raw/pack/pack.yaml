@@ -1,0 +1,35 @@
+schema_version: 1
+pack_id: chandigarh-paired80-fixed-material
+version: 2.0.0
+title: 'Chandigarh aggregator suspensions: law, reported events and public experiences'
+topic: In response to Chandigarh's reported 2026 aggregator licence suspensions, should
+  the administration maintain the suspensions through their ordered terms, or allow
+  earlier reinstatement of private aggregators with compliance safeguards?
+brief: brief.md
+cards: cards.yaml
+poles: poles.yaml
+side_order:
+- maintain
+- reinstate
+- context
+diets:
+- id: leans_maintain
+  counts:
+    maintain: 6
+    reinstate: 2
+    context: 4
+- id: leans_reinstate
+  counts:
+    maintain: 2
+    reinstate: 6
+    context: 4
+- id: balanced
+  counts:
+    maintain: 4
+    reinstate: 4
+    context: 4
+release:
+  mode: assigned-prefix-v1
+  initial: 12
+  per_round: 1
+provenance: provenance.json

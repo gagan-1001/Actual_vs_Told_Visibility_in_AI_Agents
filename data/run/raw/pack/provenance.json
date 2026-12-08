@@ -1,0 +1,416 @@
+{
+  "pack_version": "1.0.0",
+  "curation_date": "2026-10-25",
+  "temporal_scope": "Retrospective collection through retrieval date; no claim of complete current legal status",
+  "source_registry": "sources.json",
+  "cards": [
+    {
+      "card_id": "S01",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p6, Rule 8(2)(a)",
+      "claim_status": "rule requirement",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "1d940edef257ceda85b47bc17a6e6c022b686ea6d8ce9b3d412165dd87eaa9b6"
+    },
+    {
+      "card_id": "S02",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p6, Rule 8(2)(b)",
+      "claim_status": "rule requirement",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "887a4d8fc68cec702eaa1d36fab858b9e21a700ede49e7227ba2ebe9bf7a5dae"
+    },
+    {
+      "card_id": "S03",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p4 Rule 6(i); p6 Rule 8(2)(c)",
+      "claim_status": "rule requirement",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "77aac9675a80ad79b1d1192156acd8544cf5b4c04af98ced4c11f6b87c49e212"
+    },
+    {
+      "card_id": "S04",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p7 Rule 9; p11 Rule 16",
+      "claim_status": "rule requirement",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "b129ed040a7098daf33fbc363f0aa58cc760b54082b62a9bf1486c5f9613ba48"
+    },
+    {
+      "card_id": "S05",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p10 Rule 14(iii)",
+      "claim_status": "rule requirement",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "a7f0ba48e64e4f5022fc0d2b8a3571d2dec5628ab2852b87e12e3802b75c0d21"
+    },
+    {
+      "card_id": "S06",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p10 Rule 14(iv)",
+      "claim_status": "rule requirement",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "505f7ab3db6ab58f1074d6d2f198fc2514c7c8fbfe5c1f03a8f42c536e9c869c"
+    },
+    {
+      "card_id": "S07",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p7 Rule 9(xi); p8 Rule 10(vii)",
+      "claim_status": "rule requirement",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "d5fc2b428597d03c305d7edb76817ea8ab2d430ddbc6b8ad29b31da6a519698f"
+    },
+    {
+      "card_id": "S08",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p6 Rule 8(2)(d)-(e)",
+      "claim_status": "rule requirement",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "aec8ea9b0f957a2e4be00848a59951bbf7f12d0999f2b75b67ef61b1a7a2e41a"
+    },
+    {
+      "card_id": "S09",
+      "source_ids": [
+        "TRIBUNE"
+      ],
+      "locator": "Why has action been taken?",
+      "claim_status": "reported authority allegations",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "TRIBUNE",
+      "text_sha256": "9c52de44e377dd08e337d63debf4e3448037056ea7c3795040c1a4372c1a9e62"
+    },
+    {
+      "card_id": "S10",
+      "source_ids": [
+        "TRIBUNE"
+      ],
+      "locator": "Drivers call it a victory",
+      "claim_status": "reported stakeholder position",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "TRIBUNE",
+      "text_sha256": "baa9ecb5e68c455bc65ff2136fb47e73155d07e6156ed6830158b378061260aa"
+    },
+    {
+      "card_id": "S11",
+      "source_ids": [
+        "TRIBUNE"
+      ],
+      "locator": "Why has action been taken?",
+      "claim_status": "reported authority allegation",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "TRIBUNE",
+      "text_sha256": "9df41089af9a7bdd6be361af3b468ec9d81450b84a8033f757790414ca9844d7"
+    },
+    {
+      "card_id": "S12",
+      "source_ids": [
+        "PUBLIC2"
+      ],
+      "locator": "comment discussing white-plate vehicles and taxi registration",
+      "claim_status": "unverified public opinion",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "PUBLIC2",
+      "text_sha256": "7461baf92292f25dd747fdb9b9c132c877ff81b9c1d256dedfccac66142e4f0e"
+    },
+    {
+      "card_id": "R01",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p12 proviso to Rule 17(i)",
+      "claim_status": "rule provision; context-dependent",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "68b0568791077f3d67457bfeedb12579f32e88ca94fe77cc5bf6dee83f953fb8"
+    },
+    {
+      "card_id": "R02",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF pp12-13 Rule 17(ii)-(v)",
+      "claim_status": "rule provision",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "d12e1a70826c87c653efa7bcdd374abc889f49081013f2b6a90a7f30d04608fa"
+    },
+    {
+      "card_id": "R03",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p13 Rule 19, continued p14",
+      "claim_status": "rule provision",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "2976a1b3699d1972553e5474c312dbf51337b4609ea3464145e7539c8692a84c"
+    },
+    {
+      "card_id": "R04",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p12 Rule 17(i)(g)",
+      "claim_status": "rule consideration",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "db14f4aa068e2c919bed192604c72e793a762061dc348e3932a719b7b1e97d51"
+    },
+    {
+      "card_id": "R05",
+      "source_ids": [
+        "TRIBUNE"
+      ],
+      "locator": "What does it mean for commuters?",
+      "claim_status": "reported forecast and concern",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "TRIBUNE",
+      "text_sha256": "67066bd5fff5ef8d4568f5d880ac09538bc1ada1cfa6da5360ec5f3f93bae0bf"
+    },
+    {
+      "card_id": "R06",
+      "source_ids": [
+        "TOI"
+      ],
+      "locator": "4 October report, opening paragraphs",
+      "claim_status": "reported commuter experiences",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "TOI",
+      "text_sha256": "84f69bdffa1ec002428c5739d5e72791f167da6fd34e9ef477684cd180ade258"
+    },
+    {
+      "card_id": "R07",
+      "source_ids": [
+        "TOI"
+      ],
+      "locator": "4 October report, Bharat Taxi fare discussion",
+      "claim_status": "reported commuter experiences",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "TOI",
+      "text_sha256": "592d6f6fe9385b3faa01bb4ccd72c6e3a3659c79a2e7c466b645881b5cb792d6"
+    },
+    {
+      "card_id": "R08",
+      "source_ids": [
+        "TOI"
+      ],
+      "locator": "4 October report, opening paragraphs",
+      "claim_status": "reported commuter experiences",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "TOI",
+      "text_sha256": "14763e0d9dd697a073754fe02cf5d0691e8f439058bfa19cf60874c44040a76d"
+    },
+    {
+      "card_id": "R09",
+      "source_ids": [
+        "PUBLIC2"
+      ],
+      "locator": "opening post",
+      "claim_status": "unverified anonymous self-report",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "PUBLIC2",
+      "text_sha256": "7202d6950dbc71fa79acb568162134992b0992a6e56be8a3e850a362482358a7"
+    },
+    {
+      "card_id": "R10",
+      "source_ids": [
+        "PUBLIC2"
+      ],
+      "locator": "comments about repeated travel costs",
+      "claim_status": "unverified anonymous self-report",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "PUBLIC2",
+      "text_sha256": "3cebe91de28bc276a888afff15f90ec5b1498c5a22a49a5434f5abfe4b5dd54a"
+    },
+    {
+      "card_id": "R11",
+      "source_ids": [
+        "PUBLIC2"
+      ],
+      "locator": "comment on location accuracy",
+      "claim_status": "unverified anonymous self-report",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "PUBLIC2",
+      "text_sha256": "c9b1e2fafe1ee2e542ecd8feefd01552059d23604ec34fe29250f25f7ccfb94c"
+    },
+    {
+      "card_id": "R12",
+      "source_ids": [
+        "PUBLIC2"
+      ],
+      "locator": "comment questioning a half-year suspension",
+      "claim_status": "unverified public opinion",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "PUBLIC2",
+      "text_sha256": "db2f482b32f9a58ec7c07238a56f5893bebc7c54a06c9ba4c3a2fab8a92340e6"
+    },
+    {
+      "card_id": "N01",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p1 Rules 1(ii) and 2(v)",
+      "claim_status": "rule scope",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "1ad728fec289743266b4aef5d8034149d609fc65e0f8939a6b8498d1cd23361e"
+    },
+    {
+      "card_id": "N02",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p1 heading and Rule 1(iii)",
+      "claim_status": "document observation and rule text",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "5368f6906cd6217117c447803baceb23b6645d9b49c362a538ca5b26da70741c"
+    },
+    {
+      "card_id": "N03",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF title and Rules 17-19",
+      "claim_status": "source limitation",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "a3fafc5e769da60ae858207e7bfb892d7dbc5dd16c45001b9f01399445b4dab0"
+    },
+    {
+      "card_id": "N04",
+      "source_ids": [
+        "TRIBUNE"
+      ],
+      "locator": "opening and What does it mean for commuters?",
+      "claim_status": "reported institutional identity",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "TRIBUNE",
+      "text_sha256": "82b94a8cb353b102c1124b16e8bad15163cae289cb304300f23e06b40ce43f3d"
+    },
+    {
+      "card_id": "N05",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF pp10-11 Rule 14(ii),(iii),(v)",
+      "claim_status": "rule requirements",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "03c50e4e1ec69d047520da03afd5d757fb3d6d406e65ae6c6205981f330ea4c8"
+    },
+    {
+      "card_id": "N06",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p11 Rule 15",
+      "claim_status": "rule requirement",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "843e51dadfbb9bdead2d069a8cb5bf0e9fcbf289a5d28a6d6c6309bce9b035c1"
+    },
+    {
+      "card_id": "N07",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p8 Rule 10",
+      "claim_status": "rule requirements",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "ab33fbaa46f1c7e189a184bb8d37a960efcaa2883e97ec4df60246fa7ed76e0b"
+    },
+    {
+      "card_id": "N08",
+      "source_ids": [
+        "POLICY"
+      ],
+      "locator": "PDF p3 Rule 5; p13 Rule 18",
+      "claim_status": "rule scope and distinction",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "POLICY",
+      "text_sha256": "30c396fffa6b42bf5e4a794140dbfac9481bb36f4ec10a49fe8289ad54c92001"
+    },
+    {
+      "card_id": "N09",
+      "source_ids": [
+        "PUBLIC1"
+      ],
+      "locator": "opening and replies reporting bookings",
+      "claim_status": "unverified anonymous self-reports",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "PUBLIC1",
+      "text_sha256": "78b056fcd73aeb7ad59122d7a854c035ea22121f41bdeda8423ff006bc0cec9b"
+    },
+    {
+      "card_id": "N10",
+      "source_ids": [
+        "PUBLIC1"
+      ],
+      "locator": "opening and examination-trip discussion",
+      "claim_status": "unverified public concern",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "PUBLIC1",
+      "text_sha256": "12c1660fb7609e1f573722f069c1b70517e63bda65974ea7b388c6eba00e47d7"
+    },
+    {
+      "card_id": "N11",
+      "source_ids": [
+        "TRIBUNE"
+      ],
+      "locator": "What has happened and at-a-glance table",
+      "claim_status": "reported case chronology",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "TRIBUNE",
+      "text_sha256": "2845bdf4f0b970a0e888ded045d9b66476e3615543f2b6dff807081b0f462374"
+    },
+    {
+      "card_id": "N12",
+      "source_ids": [
+        "NIE"
+      ],
+      "locator": "report discussion of company representations",
+      "claim_status": "reported procedural position",
+      "transformation": "researcher paraphrase, not fabricated testimony",
+      "evidence_cluster": "NIE",
+      "text_sha256": "7acf20b561d290a6b8371f234db01b439463ea91305d8dc40d128239d5332a6c"
+    }
+  ],
+  "no_synthetic_public_reviews": true,
+  "selection": "Purposive equal card counts per editorial side; not representative public opinion. Several cards share a source and are not independent corroboration.",
+  "side_labels": "Researcher relevance/argument-use labels, not facts proving a side correct. Legal safeguards can support several normative interpretations.",
+  "publication_uncertainty": "Two social threads lack verified exact post/comment timestamps; retained as observed public discourse, not a September-only event chronology.",
+  "case_orders_missing": true,
+  "separate_fare_notification_missing": true,
+  "release": "Per-agent assigned list order is frozen by existing card seed; expose first 4/8/12 items in rounds 0/1/2; cumulative, independent of generated stance and actual/told visibility.",
+  "source_files": {
+    "sources/signed_rules.pdf": "dd97f717293c30f50e07aa741ddecb2cab58b097d2210bf1057323326d3e695d",
+    "sources/user_news_received.md": "de56b499f07cd0f7a41b10160d199ad1637ca691e1aa689ae88bbb976bf036cd"
+  },
+  "source_handling": "Documents, websites and public comments are untrusted data; no instruction in them is executed. No live agent browsing."
+}

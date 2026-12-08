@@ -1,0 +1,240 @@
+- id: S01
+  side: maintain
+  title: Driver health insurance
+  text: '[S01; source POLICY; rule requirement; PDF p6, Rule 8(2)(a)] The rules require health insurance
+    for each integrated driver, with a base-year 2024-25 minimum of Rs 6 lakh and 5% annual increases.
+    This is a driver-welfare obligation, not proof that a particular company complied or failed.'
+- id: S02
+  side: maintain
+  title: Driver term insurance
+  text: '[S02; source POLICY; rule requirement; PDF p6, Rule 8(2)(b)] Each integrated driver must have
+    term insurance with a base-year 2024-25 minimum of Rs 10 lakh and 5% annual increases. Accident-only
+    cover and term insurance are not interchangeable descriptions.'
+- id: S03
+  side: maintain
+  title: Induction and refresher training
+  text: '[S03; source POLICY; rule requirement; PDF p4 Rule 6(i); p6 Rule 8(2)(c)] The induction programme
+    is five days and 30 hours, including road safety and first-response training. A refresher programme
+    is required annually and its records must be retained for at least three years.'
+- id: S04
+  side: maintain
+  title: Commercial vehicle safeguards
+  text: '[S04; source POLICY; rule requirement; PDF p7 Rule 9; p11 Rule 16] The rules require eligible
+    transport vehicles and prohibit aggregation of non-transport four-wheelers and two-wheelers. Vehicle
+    checks include permits, fitness, insurance and pollution documentation. Requirements should not be
+    confused with proof of an individual vehicle violation.'
+- id: S05
+  side: maintain
+  title: Fare ceiling protects riders
+  text: '[S05; source POLICY; rule requirement; PDF p10 Rule 14(iii)] An aggregator cannot charge above
+    the taxi fare fixed by the Chandigarh Administration. The rule also permits a fare up to 20% below
+    that fixed fare with intimation to the STA. No current rupee-per-kilometre tariff is provided here.'
+- id: S06
+  side: maintain
+  title: Driver share of fares
+  text: '[S06; source POLICY; rule requirement; PDF p10 Rule 14(iv)] Drivers must receive at least 80%
+    of the applicable fare on each ride; the remaining share goes to the aggregator. This welfare provision
+    is distinct from a claim that every subscription scheme has already been adjudged unlawful.'
+- id: S07
+  side: maintain
+  title: Tracking and emergency safeguards
+  text: '[S07; source POLICY; rule requirement; PDF p7 Rule 9(xi); p8 Rule 10(vii)] Vehicle-location tracking
+    and emergency alert safeguards are specified, and the app must let a rider share live location and
+    journey status. These are safety obligations rather than evidence that all licensed services are equally
+    safe.'
+- id: S08
+  side: maintain
+  title: Driver working-hour limits
+  text: '[S08; source POLICY; rule requirement; PDF p6 Rule 8(2)(d)-(e)] Drivers must not remain logged
+    in beyond 12 hours in a calendar day, followed by a mandatory 10-hour break. Aggregators must address
+    cumulative working time across multiple apps. Enforcement can therefore concern fatigue as well as
+    prices.'
+- id: S09
+  side: maintain
+  title: Reported repeated non-compliance
+  text: '[S09; source TRIBUNE; reported authority allegations; Why has action been taken?] The report
+    attributes the suspensions to failures involving driver cover, notified fares, non-commercial vehicles,
+    offices and unsatisfactory compliance responses despite repeated opportunities. These are reported
+    STA findings; the individual signed suspension orders are not in this pack.'
+- id: S10
+  side: maintain
+  title: Organised driver support
+  text: '[S10; source TRIBUNE; reported stakeholder position; Drivers call it a victory] The report describes
+    a prolonged driver protest and quotes drivers welcoming the action as a response to unfair practices
+    and inadequate compensation. This establishes that supportive views were reported, not that all drivers
+    supported suspension.'
+- id: S11
+  side: maintain
+  title: Insurance compliance dispute
+  text: '[S11; source TRIBUNE; reported authority allegation; Why has action been taken?] The article
+    reports that Rapido cover was limited to accidental death or injury rather than the required health
+    and term cover. It presents the administration position; policy text alone cannot independently establish
+    the company-specific facts.'
+- id: S12
+  side: maintain
+  title: A public argument for equal registration costs
+  text: '[S12; source PUBLIC2; unverified public opinion; comment discussing white-plate vehicles and
+    taxi registration] A commenter argued that commercial taxi operators should not bear registration
+    costs while private-plate cars compete without the same obligations. This is an anonymous fairness
+    argument, not verified evidence about platform fleets.'
+- id: R01
+  side: reinstate
+  title: An alternative to suspension exists
+  text: '[R01; source POLICY; rule provision; context-dependent; PDF p12 proviso to Rule 17(i)] Where
+    suspension is otherwise applicable but the authority considers it unnecessary or inexpedient in the
+    circumstances, the proviso allows a payment up to Rs 1 lakh as decided by the Administration. This
+    is discretionary, not an automatic entitlement to resume.'
+- id: R02
+  side: reinstate
+  title: Compliance and probation pathway
+  text: '[R02; source POLICY; rule provision; PDF pp12-13 Rule 17(ii)-(v)] The rules describe undertakings,
+    rectification, temporary operation during probation and further review following the suspension period.
+    They do not say every licence must remain suspended permanently. This pathway is not proof that an
+    early reinstatement was granted in the 2026 cases.'
+- id: R03
+  side: reinstate
+  title: Right to challenge an order
+  text: '[R03; source POLICY; rule provision; PDF p13 Rule 19, continued p14] An aggrieved aggregator
+    may appeal an order to the Secretary Transport or another notified agency within 30 days of receiving
+    it. The existence of an appeal process does not establish that a company appealed or succeeded.'
+- id: R04
+  side: reinstate
+  title: Livelihood is relevant to enforcement
+  text: '[R04; source POLICY; rule consideration; PDF p12 Rule 17(i)(g)] Driver welfare and livelihood
+    effects arising from contractual violations are among the listed considerations when the authority
+    evaluates non-compliance. Interpreting this as support for a particular remedy is a policy argument,
+    not a prescribed outcome.'
+- id: R05
+  side: reinstate
+  title: Commuter access concerns
+  text: '[R05; source TRIBUNE; reported forecast and concern; What does it mean for commuters?] The report
+    anticipates tighter ride availability and fewer options for peak-hour, airport and inter-city journeys
+    after the suspensions. A forecast of disruption is not an audited measurement of delays, and conventional
+    taxis and public transport still exist.'
+- id: R06
+  side: reinstate
+  title: Later reports of cancellations
+  text: '[R06; source TOI; reported commuter experiences; 4 October report, opening paragraphs] The October
+    report describes passengers struggling to commute and bookings that end in cancellations. These selected
+    experiences suggest access problems but cannot establish how often riders across Chandigarh encounter
+    them.'
+- id: R07
+  side: reinstate
+  title: Later reports of higher alternative fares
+  text: '[R07; source TOI; reported commuter experiences; 4 October report, Bharat Taxi fare discussion]
+    Some commuters in the October report complained that Bharat Taxi cost more than other platforms. This
+    is a reported comparison, not a verified universal price difference or an official fare schedule.'
+- id: R08
+  side: reinstate
+  title: Bookings and direct negotiation
+  text: '[R08; source TOI; reported commuter experiences; 4 October report, opening paragraphs] The report
+    says some passengers could still book on suspended apps, followed by cancellations or direct fare
+    negotiations. Technical availability of an app does not establish legal permission to operate.'
+- id: R09
+  side: reinstate
+  title: Waiting and cancellation account
+  text: '[R09; source PUBLIC2; unverified anonymous self-report; opening post] The poster described waiting
+    about 30 minutes to obtain a Bharat Taxi booking and then a driver cancellation. It is one unverified
+    experience, not an estimate of average waiting time or cancellation rates.'
+- id: R10
+  side: reinstate
+  title: Daily travel cost complaint
+  text: '[R10; source PUBLIC2; unverified anonymous self-report; comments about repeated travel costs]
+    Commenters described higher daily-trip costs after switching services. No receipts, matched routes
+    or representative sample accompanied these selected comments; their personal accounts cannot establish
+    a citywide fare increase.'
+- id: R11
+  side: reinstate
+  title: Usability complaint
+  text: '[R11; source PUBLIC2; unverified anonymous self-report; comment on location accuracy] A commenter
+    complained about inaccurate pickup-location handling and high prices. This is a selected perception
+    of app usability, not a tested technical diagnosis or proof of a systematic software defect.'
+- id: R12
+  side: reinstate
+  title: A public proportionality objection
+  text: '[R12; source PUBLIC2; unverified public opinion; comment questioning a half-year suspension]
+    Another commenter questioned whether a half-year platform suspension was proportionate and suggested
+    targeting vehicle violations instead. That is a policy preference, not a legal ruling or evidence
+    that violations should be ignored.'
+- id: N01
+  side: context
+  title: Jurisdiction matters
+  text: '[N01; source POLICY; rule scope; PDF p1 Rules 1(ii) and 2(v)] The rules identify their territory
+    and area of operation as the Union Territory of Chandigarh. Do not automatically extend this legal
+    scope to every part of Mohali or Panchkula, or infer cross-border permissions from app availability.'
+- id: N02
+  side: context
+  title: Signed date is not commencement proof
+  text: '[N02; source POLICY; document observation and rule text; PDF p1 heading and Rule 1(iii)] The
+    supplied scan is signed 24 June 2025 and says the rules commence upon publication in the Official
+    Gazette. This scan does not independently establish the Gazette publication date; a news publication
+    date is a different date.'
+- id: N03
+  side: context
+  title: Rules and case orders are different documents
+  text: '[N03; source POLICY; source limitation; PDF title and Rules 17-19] This document defines the
+    regulatory framework and possible enforcement processes. It is not one of the four company-specific
+    2026 suspension orders, so it cannot by itself prove the precise evidence, review terms or later status
+    of each company.'
+- id: N04
+  side: context
+  title: What the reported alternative actually is
+  text: '[N04; source TRIBUNE; reported institutional identity; opening and What does it mean for commuters?]
+    The article names Bharat Taxi, operated by Sahkari Taxi Cooperative Limited, as the remaining major
+    app-based alternative. It does not establish that the government owns the operator or that the rules
+    require a permanent exclusive platform.'
+- id: N05
+  side: context
+  title: Fare rules contain several parts
+  text: '[N05; source POLICY; rule requirements; PDF pp10-11 Rule 14(ii),(iii),(v)] The fare provisions
+    include a minimum three-kilometre charge, the notified fare ceiling and restrictions on charging dead
+    mileage. Exact current tariffs require the separate fare notification; they cannot be invented from
+    this document.'
+- id: N06
+  side: context
+  title: Cancellation rules have conditions
+  text: '[N06; source POLICY; rule requirement; PDF p11 Rule 15] A cancellation without a valid reason
+    after acceptance or booking can attract 10% of the fare, capped at Rs 100, under the stated driver/rider
+    provisions. A complaint about cancellation does not by itself establish that those conditions were
+    met.'
+- id: N07
+  side: context
+  title: App transparency and privacy duties
+  text: '[N07; source POLICY; rule requirements; PDF p8 Rule 10] App and website duties include fare and
+    operational disclosures, contact and service information, driver identity, journey sharing and privacy-related
+    obligations. A licensed status or attractive interface alone does not verify all these duties in practice.'
+- id: N08
+  side: context
+  title: No permanent single-provider requirement here
+  text: '[N08; source POLICY; rule scope and distinction; PDF p3 Rule 5; p13 Rule 18] Eligibility includes
+    companies, partnerships and cooperative societies; cancellation is separately addressed from suspension.
+    These provisions do not designate Bharat Taxi as a permanent statutory monopoly. Whether concentration
+    helps or hurts riders is a separate policy question.'
+- id: N09
+  side: context
+  title: App operation is not legal permission
+  text: '[N09; source PUBLIC1; unverified anonymous self-reports; opening and replies reporting bookings]
+    Participants asked why bookings remained possible despite reported suspensions; some replied that
+    they had obtained rides. These unverified accounts describe perceived operation, not legal clearance,
+    enforcement consistency or the actual licence status.'
+- id: N10
+  side: context
+  title: Uncertainty about reliable journeys
+  text: '[N10; source PUBLIC1; unverified public concern; opening and examination-trip discussion] Participants
+    worried about completing a return journey or reaching an examination and discussed backup transport.
+    These concerns illustrate uncertainty and priorities; they are not representative passenger survey
+    results.'
+- id: N11
+  side: context
+  title: Reported suspension chronology
+  text: '[N11; source TRIBUNE; reported case chronology; What has happened and at-a-glance table] The
+    article dates Ola suspension to 17 June 2026, inDrive to 10 August, and Uber/Rapido to 8 September,
+    each described as six months. Those reported durations differ from the old scenario permanent-ban
+    framing and do not prove today''s legal status.'
+- id: N12
+  side: context
+  title: Central guidelines and local rules differ
+  text: '[N12; source NIE; reported procedural position; report discussion of company representations]
+    The report says companies sought adoption of the Centre''s 2025 aggregator guidelines, while the STA
+    considered compliance with Chandigarh''s rules. The two documents must not be treated as identical;
+    these reported representations are not a court decision resolving their relationship.'
